@@ -1,17 +1,18 @@
-//
-//  SWearCompanionApp.swift
-//  SWearCompanion
-//
-//  Created by Vaibhav Gupta on 10/08/25.
-//
-
 import SwiftUI
 
 @main
 struct SWearCompanionApp: App {
+    @StateObject private var healthManager = HealthManager()
+    @StateObject private var bluetoothService = BluetoothService()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(healthManager)
+                .environmentObject(bluetoothService)
+                .onAppear {
+                    healthManager.requestAuthorization()
+                }
         }
     }
 }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Required to sync fitness data from your watch.</string>
+    <key>NSHealthShareUsageDescription</key>
+    <string>This app uses Health data to sync your heart rate and steps.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>This app saves your fitness data to Apple Health.</string></dict>
+</plist>

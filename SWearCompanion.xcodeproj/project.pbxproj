@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		279860572E48BDA5004DCEA4 /* BluetoothService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279860562E48BDA5004DCEA4 /* BluetoothService.swift */; };
+		27C01D5A2E48B94F00CA44BD /* HealthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27C01D592E48B94F00CA44BD /* HealthManager.swift */; };
 		27CC624A2E48A79000DCC5E9 /* SWearCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CC62492E48A79000DCC5E9 /* SWearCompanionApp.swift */; };
 		27CC624C2E48A79000DCC5E9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CC624B2E48A79000DCC5E9 /* ContentView.swift */; };
 		27CC624E2E48A7A400DCC5E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 27CC624D2E48A7A400DCC5E9 /* Assets.xcassets */; };
@@ -34,6 +36,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		279860562E48BDA5004DCEA4 /* BluetoothService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothService.swift; sourceTree = "<group>"; };
+		2798605A2E48C1BD004DCEA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		27AEA8C82E571A11005726EF /* SWearCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SWearCompanion.entitlements; sourceTree = "<group>"; };
+		27C01D592E48B94F00CA44BD /* HealthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthManager.swift; sourceTree = "<group>"; };
 		27CC62462E48A79000DCC5E9 /* SWearCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SWearCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		27CC62492E48A79000DCC5E9 /* SWearCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SWearCompanionApp.swift; sourceTree = "<group>"; };
 		27CC624B2E48A79000DCC5E9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -94,10 +100,14 @@
 		27CC62482E48A79000DCC5E9 /* SWearCompanion */ = {
 			isa = PBXGroup;
 			children = (
+				27AEA8C82E571A11005726EF /* SWearCompanion.entitlements */,
+				2798605A2E48C1BD004DCEA4 /* Info.plist */,
 				27CC62492E48A79000DCC5E9 /* SWearCompanionApp.swift */,
 				27CC624B2E48A79000DCC5E9 /* ContentView.swift */,
 				27CC624D2E48A7A400DCC5E9 /* Assets.xcassets */,
 				27CC624F2E48A7A400DCC5E9 /* Preview Content */,
+				27C01D592E48B94F00CA44BD /* HealthManager.swift */,
+				279860562E48BDA5004DCEA4 /* BluetoothService.swift */,
 			);
 			path = SWearCompanion;
 			sourceTree = "<group>";
@@ -257,7 +267,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				279860572E48BDA5004DCEA4 /* BluetoothService.swift in Sources */,
 				27CC624C2E48A79000DCC5E9 /* ContentView.swift in Sources */,
+				27C01D5A2E48B94F00CA44BD /* HealthManager.swift in Sources */,
 				27CC624A2E48A79000DCC5E9 /* SWearCompanionApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -419,12 +431,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SWearCompanion/SWearCompanion.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"SWearCompanion/Preview Content\"";
 				DEVELOPMENT_TEAM = 3TAS23UWQ2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SWearCompanion/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -448,12 +462,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SWearCompanion/SWearCompanion.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"SWearCompanion/Preview Content\"";
 				DEVELOPMENT_TEAM = 3TAS23UWQ2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SWearCompanion/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
